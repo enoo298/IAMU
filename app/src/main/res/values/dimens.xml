@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="grid_spacing">12dp</dimen>
+    <!-- opcionalno, korisno za item_grid ako želiš -->
+    <dimen name="grid_image_size">120dp</dimen>
+</resources>

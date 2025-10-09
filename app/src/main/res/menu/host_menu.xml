@@ -1,0 +1,20 @@
+<!-- res/menu/host_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/miItems"
+        android:title="@string/items"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/miAbout"
+        android:title="@string/about"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/miExit"
+        android:title="@string/exit"
+        app:showAsAction="never" />
+    <!-- ako nemaš ikonu, ne stavljaj android:icon -->
+</menu>
